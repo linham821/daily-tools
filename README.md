@@ -8,6 +8,7 @@
 
 | 工具 | 干什么 | 用法 |
 | --- | --- | --- |
+| [subs-convert](tools/subs-convert/) | 把字幕在 SRT 和 VTT 之间互相转换，不改时间轴也不改文字 | `python3 tool.py in.srt -o out.vtt` |
 | [srt-shift](tools/srt-shift/) | 字幕整体比画面晚了/早了，把整份 SRT 的时间轴一起平移 | `python3 tools/srt-shift/tool.py in.srt -s -1.5 -o out.srt` |
 
 ## 目录
